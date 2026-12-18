@@ -41,7 +41,7 @@ def show_ecg_plot(signal, sampling_frequency=300, signal_id=None, duration=30):
       ax.set_yticklabels([])
 
       if i == 2:
-          ax.set_xlabel("Tempo (s)")
+          ax.set_xlabel("Time (s)")
       if i == 1:
           ax.set_ylabel("ECG (μV)")
       for j in np.arange(i * 10, (i + 1) * 10, 0.2):  # vertical grid lines (5mm = 0.2s)
